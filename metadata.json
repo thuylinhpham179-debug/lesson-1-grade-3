@@ -1,0 +1,6 @@
+{
+  "name": "Tiếng Anh Lớp 3 - Custom Lesson 10",
+  "description": "Bài học tương tác Tiếng Anh lớp 3 về cách chào hỏi và giới thiệu bản thân thông qua hội thoại, sfx, lật thẻ flashcard, đóng vai nhân vật và câu hỏi trắc nghiệm.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
